@@ -1,0 +1,11 @@
+date,product,region,units_sold,unit_price
+2026-01-01,Laptop,Colombo,5,250000
+2026-01-02,Phone,Kandy,12,85000
+2026-01-03,Laptop,Galle,3,250000
+2026-01-04,Tablet,Colombo,8,45000
+2026-01-05,Phone,Kandy,10,85000
+2026-01-06,Tablet,Galle,6,45000
+2026-01-07,Laptop,Colombo,4,250000
+2026-01-08,Phone,Galle,15,85000
+2026-01-09,Tablet,Kandy,9,45000
+2026-01-10,Laptop,Kandy,2,250000
